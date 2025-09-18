@@ -1,0 +1,2 @@
+Income: 30.0
+Expense - food: 5.0
